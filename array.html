@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="jitu">
+
+<head>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.2.7/angular.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.2.7/angular-route.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.2.7/angular-resource.js"></script>
+    <script src="createmodule.js"></script>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables</title>
+</head>
+
+<body>
+    <!-- <div ng-init="detail =['jitendra', 'rahul', 'keshav']">
+        <p ng-repeat="print in detail">{{print[0]}}</p>
+
+    </div> -->
+    <div ng-controller="myModuleController">
+
+        <input type="text" ng-model="name">
+        <input type="text" ng-model="city"><br>
+        Name :{{name}}
+        <br>
+        City :{{city}}
+
+        {{detail()}}
+        {{details()}}
+
+    </div>
+
+</body>
+
+</html>

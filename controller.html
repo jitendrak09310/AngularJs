@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.8.3/angular.min.js"></script>
+
+  <script type="text/javascript">
+    var m = angular.module("sample", []);
+    m.controller = ("emp", function () {
+      this.name = "Jitendra";
+      this.salary = 43000;
+    });
+  </script>
+  <title>Controller</title>
+</head>
+
+<body ng-app="sample">
+  <div ng-controller="emp as o">
+    My name is {{o.name}}. I am earning {{o.salary}} per month only.
+  </div>
+</body>
+
+</html>

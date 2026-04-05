@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html ng-app="ht">
+<!-- Here we can call the module. Put the name of the module only. -->
+
+<head>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.4.5/angular.min.js"></script>
+
+    <!-- Include angular-cdn-src -->
+    <script src="angular-cdn-src.min.js"></script>
+    <title>Data Binding</title>
+
+    <style type="text/css">
+        /* this feature is {{color}} not working here. but it is a good feature. */
+        .jitu {
+            background-color: {
+                    {
+                    color
+                }
+            }
+
+            ;
+        }
+    </style>
+</head>
+
+<body>
+    <input type="text" ng-model="number"><br>
+    <!-- This is your result: {{number}} -->
+
+    <!-- {{"This is your result:"+ number}} -->
+
+    This is your result: <span ng-bind="number"></span><br>
+    <select name="" id="" class="jitu" ng-model="color">
+
+        <option value="">red</option>
+        <option value="">blue</option>
+        <option value="">green</option>
+        <option value="">yellow</option>
+    </select>
+    <p>This is the test paragraph.</p>
+</body>
+
+</html>
